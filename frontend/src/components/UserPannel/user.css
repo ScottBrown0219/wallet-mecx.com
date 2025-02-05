@@ -1,5 +1,5 @@
 .user-pannel {
-  background-color: #000;
+  background-color: rgb(0, 0, 0);
   text-align: center;
   margin-top: 5%;
 }
@@ -28,4 +28,19 @@
   .content-area {
     padding: 1rem;
     flex: 1; /* Allow the content area to take remaining space */
+  }
+
+  @media screen and (max-width:800px) {
+    .main-content {
+      display: block;
+      justify-items: center;
+
+    }
+    .main-area {
+      display: flex;
+
+    }
+    .content-area {
+      width: 100%;
+    }
   }

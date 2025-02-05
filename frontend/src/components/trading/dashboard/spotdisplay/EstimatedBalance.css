@@ -72,3 +72,25 @@
 .arrow-right {
   font-size: 0.8rem;
 }
+
+@media screen and (max-width:800px) {
+  .balance-amount {
+    margin: auto;
+    place-items: center;
+  }
+
+  .balance-value {
+    justify-content: center;
+  }
+  .estimated-balance-header {
+    justify-self:center;
+  }
+  .estimated-balance-label {
+    font-size: 23px;
+  }
+  .pnl {
+    justify-content: center;
+  }
+  
+  
+}

@@ -123,3 +123,13 @@
   visibility: visible;
 }
 
+@media screen and (max-width: 800px) {
+  .futures-fees {
+    margin: auto;
+  }
+  .futuretaker-fee {
+    justify-items: flex-end;
+    display: block;
+  }
+}
+

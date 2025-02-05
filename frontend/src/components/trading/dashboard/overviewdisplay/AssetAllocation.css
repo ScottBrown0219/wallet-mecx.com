@@ -65,3 +65,9 @@
 .asset-allocation-item .allocation-percentage{
   opacity: 0.8;
 }
+
+@media screen and (max-width: 800px) {
+  .asset-allocation-content {
+    display: flow;
+  }
+}

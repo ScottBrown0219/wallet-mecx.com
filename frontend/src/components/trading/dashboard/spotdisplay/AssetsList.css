@@ -211,4 +211,9 @@ tbody tr:hover {
   .search-and-filter {
     margin-top: 10px;
   }
+
+  .right-header-content {
+    display: grid;
+    justify-items: end;
+  }
 }

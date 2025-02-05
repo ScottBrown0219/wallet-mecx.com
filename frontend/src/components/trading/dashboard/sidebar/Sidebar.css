@@ -1,8 +1,10 @@
 /* Sidebar.css */
 
 .sidebar {
-  width: 230px; /* Increased width for text */
-  padding-top: 30px; /* Add padding to the top */
+  width: 230px;
+  /* Increased width for text */
+  padding-top: 30px;
+  /* Add padding to the top */
 }
 
 .sidebar-item {
@@ -16,14 +18,17 @@
   text-align: left;
   width: 100%;
   transition: background-color 0.2s ease, color 0.2s ease;
-  text-decoration: none; /* Remove underlines on NavLinks */
+  text-decoration: none;
+  /* Remove underlines on NavLinks */
   box-sizing: border-box;
 }
+
 .sidebar-item:hover {
   background-color: #2d3748;
   color: #fff;
   margin-bottom: 10px;
 }
+
 .sidebar-item.active {
   color: #fff;
   border-radius: 8px;
@@ -38,16 +43,33 @@
 
 .sidebar-item-text {
   display: flex;
-  flex-direction: column; /* Stack label and rate */
+  flex-direction: column;
+  /* Stack label and rate */
   margin-left: 5px;
 }
+
 .sidebar-item-label {
-  font-size: 1rem; /* Default font size */
+  font-size: 1rem;
+  /* Default font size */
   font-weight: 500;
   line-height: 1.2rem;
 }
+
 .sidebar-item-rates {
   font-size: 0.8rem;
   color: #a0aec0;
   line-height: 1rem;
+}
+
+@media screen and (max-width:800px) {
+  .sidebar {
+    font-size: 35px;
+    width: 400px;
+    display: flex;
+    padding-top: 30px;
+  }
+  .sidebar-item-rates {
+    display: none;
+  }
+
 }

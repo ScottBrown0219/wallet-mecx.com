@@ -1,0 +1,106 @@
+/* AssetsList.css */
+
+.assets-list-container {
+  background-color: #16171a; /* Dark background */
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  color: #cbd5e0; /* Light text color */
+  margin-bottom: 20px;
+}
+
+.assets-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.assets-list-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.assets-list-title h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #fff; /* White heading text */
+}
+
+.search-and-filter {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+
+.search-input {
+  background-color: #2d3748;
+  border: none;
+  color: #cbd5e0;
+  border-radius: 4px;
+  padding: 8px 12px;
+  margin-right: 10px;
+  outline: none; /* Remove outline */
+  transition: background-color 0.2s ease;
+}
+
+.search-input:focus {
+    background-color: #4a5568;
+  }
+
+.small-balances {
+  font-size: 0.9rem;
+  color: #718096;
+  cursor: pointer;
+}
+
+.small-balances:hover {
+  color: #a0aec0;
+}
+
+.assets-list-content {
+  overflow-x: auto; /* Enable horizontal scrolling on small screens */
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse; /* Collapse table borders */
+  margin-bottom: 20px;
+  border-spacing: 0;
+}
+
+thead th {
+    font-weight: 600;
+  text-align: left;
+  padding: 12px 15px;
+  color: #94a3b8; /* Light gray text for headers */
+    border-bottom: 1px solid #4a5568; /* Add border */
+}
+
+tbody tr:last-child td {
+    border-bottom: none; /* Remove border for last row */
+  }
+
+tbody td {
+  padding: 12px 15px;
+  text-align: left;
+    border-bottom: 1px solid #4a5568; /* Add border */
+}
+
+/* Add hover effect on table rows */
+tbody tr:hover {
+  background-color: #2d3748;
+}
+@media (max-width: 768px) {
+    .assets-list-title {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .search-and-filter {
+        margin-top: 10px;
+    }
+}

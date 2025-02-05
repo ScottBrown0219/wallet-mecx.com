@@ -37,3 +37,23 @@
     height: 4rem;
     filter: opacity(0.3);
 }
+
+@media screen and (max-width:800px) {
+  .recent-transactions-container .transaction-content .no-data {
+    padding: 0px;
+  }
+
+  .view {
+    display: none;
+  }
+
+  .lowest-btn {
+    display: none;
+  }
+  
+  .recent-transactions-container .header {
+    padding: 24px;
+    justify-content: center;
+  }
+
+}

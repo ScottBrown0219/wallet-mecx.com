@@ -23,7 +23,8 @@ const WalletMenu = ({ balances }) => {
       onMouseEnter={() => setIsMenuOpen(true)}
       onMouseLeave={() => setIsMenuOpen(false)}
     >
-      <button className="wallet-menu-trigger" onClick={() => Navigate('/dashboard')}>
+      {/* <button className="wallet-menu-trigger" onClick={() => Navigate('/dashboard')}> */}
+      <button className="wallet-menu-trigger">
         <span>Wallets</span>
       </button>
 

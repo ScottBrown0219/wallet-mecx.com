@@ -1,5 +1,6 @@
 // AssetsTable.jsx
 import React, { useState } from "react";
+import "./AssetsTable.css";
 import { assetsData } from "./assetsData";
 
 const AssetsTable = () => {
@@ -80,95 +81,112 @@ const AssetsTable = () => {
   ];
 
   return (
-    <div className="container">
-      <div className="d-flex justify-content-between align-items-center mb-3">
-        <h3>Assets List</h3>
-        <div className="d-flex align-items-center">
-          <input
-            type="text"
-            placeholder="Search"
-            className="form-control me-2"
-            value={searchTerm}
-            onChange={handleSearch}
-          />
-          <div className="form-check">
-            <input
-              type="checkbox"
-              className="form-check-input"
-              id="hideSmallBalances"
-              checked={hideSmallBalances}
-              onChange={handleHideSmallBalances}
-            />
-            <label className="form-check-label" htmlFor="hideSmallBalances">
-              Hide Small Balances ⓘ
-            </label>
-          </div>
-        </div>
-      </div>
-      <div className="table-responsive">
-        <table className="table table-dark table-striped table-bordered">
-          <thead>
-            <tr>
-              {headers.map((header) => (
-                <th
-                  key={header.key}
-                  onClick={() => handleSort(header.key)}
-                  style={{ cursor: "pointer" }}
-                >
-                  {header.label}
-                  {sortBy === header.key && (sortOrder === "asc" ? " ▲" : " ▼")}
-                </th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
+    <div className="assets-table-container">
+      <table>
+        <thead>
+          <tr>
+            <div className="assets-table-header">
+              <div className="assets-table-title">
+                Assets List
+                <div className="search-and-filter">
+                  <input
+                    type="text"
+                    placeholder="Search"
+                    className="search-input"
+                    value={searchTerm}
+                    onChange={handleSearch}
+                  />
+                  <label className="hide-small-balances-label">
+                    <input
+                      type="checkbox"
+                      checked={hideSmallBalances}
+                      onChange={handleHideSmallBalances}
+                    />
+                    Hide Small Balances ⓘ
+                  </label>
+                </div>
+              </div>
+
+              <div className="assets-table-headers">
+                {headers.map((header) => (
+                  <th>
+                    <span
+                      key={header.key}
+                      className="header-item"
+                      onClick={() => handleSort(header.key)}
+                    >
+                      {header.label} {header.key !== "action" && "⬍"}
+                      {sortBy === header.key &&
+                        (sortOrder === "asc" ? " ▲" : " ▼")}
+                    </span>
+                  </th>
+                ))}
+              </div>
+            </div>
+          </tr>
+        </thead>
+        <tbody>
+          <div className="assets-table-content">
             {paginatedAssets.map((asset) => (
-              <tr key={asset.id}>
-                <td>
-                  <div className="d-flex align-items-center">
-                    <span className="me-2">{asset.icon}</span>
-                    <span>{asset.name}</span>
+              <tr>
+                <div key={asset.id} className="asset-item">
+                  <td>
+                    <div className="asset-name">
+                      <span className="asset-icon">{asset.icon}</span>
+                      <span>{asset.name}</span>
+                    </div>
+                  </td>
+                  <div className="asset-values">
+                    <td>
+                      <span>
+                        {asset.totalEquity} <br /> ≈0.00 USD
+                      </span>
+                    </td>
+                    <td>
+                      <span>{asset.bonus}</span>
+                    </td>
+                    <td>
+                      <span>{asset.walletBalance}</span>
+                    </td>
+                    <td>
+                      <span>{asset.unrealizedPNL}</span>
+                    </td>
+                    <td>
+                      <span>{asset.positionMargin}</span>
+                    </td>
+                    <td>
+                      <span>{asset.orderMargin}</span>
+                    </td>
+                    <td>
+                      <span>{asset.availableMargin}</span>
+                    </td>
+                    <td>
+                      <span className="action-buttons">
+                        <span className="transfer">Transfer</span>
+                        <span className="trade">Trade</span>
+                      </span>
+                    </td>
                   </div>
-                </td>
-                <td>{asset.totalEquity} ≈0.00 USD</td>
-                <td>{asset.bonus}</td>
-                <td>{asset.walletBalance}</td>
-                <td>{asset.unrealizedPNL}</td>
-                <td>{asset.positionMargin}</td>
-                <td>{asset.orderMargin}</td>
-                <td>{asset.availableMargin}</td>
-                <td>
-                  <button className="btn btn-sm btn-outline-primary me-1">
-                    Transfer
-                  </button>
-                  <button className="btn btn-sm btn-outline-success">
-                    Trade
-                  </button>
-                </td>
+                </div>
               </tr>
             ))}
-          </tbody>
-        </table>
-      </div>
-      <div className="d-flex justify-content-between align-items-center">
-        <button
-          className="btn btn-primary"
-          onClick={goToPreviousPage}
-          disabled={currentPage === 1}
-        >
-          {"<"}
-        </button>
-        <span>
-          Page {currentPage} of {totalPages}
-        </span>
-        <button
-          className="btn btn-primary"
-          onClick={goToNextPage}
-          disabled={currentPage === totalPages}
-        >
-          {">"}
-        </button>
-      </div>
+          </div>
+          <div className="pagination">
+            <button onClick={goToPreviousPage} disabled={currentPage === 1}>
+              {"<"}
+            </button>
+            <span>
+              Page {currentPage} of {totalPages}
+            </span>
+            <button
+              onClick={goToNextPage}
+              disabled={currentPage === totalPages}
+            >
+              {">"}
+            </button>
+          </div>
+        </tbody>
+      </table>
     </div>
   );
 };

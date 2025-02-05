@@ -16,7 +16,7 @@ function BalanceDisplay() {
   return (
     <div className="balance-display">
       <div className="balance-header">
-        <h2>Estimated Balance</h2>
+        <h2 style = {{fontSize:"23px"}} >Estimated Balance</h2>
         <h1>{balance} USDT</h1>
         <p>≈ {balance} USD</p>
       </div>
