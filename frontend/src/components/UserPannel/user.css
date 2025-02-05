@@ -1,0 +1,31 @@
+.user-pannel {
+  background-color: #000;
+  text-align: center;
+  margin-top: 5%;
+}
+
+
+@media screen and (min-width: 801px) and (max-width: 5000px) {
+  .user-pannel {
+    background-color: transparent;
+  }
+  
+  
+  }
+
+  /* .app-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh; /* Use full viewport height */
+    /* background-color: #111827; */
+    /* } */ /**/
+  
+  .main-content {
+    display: flex;
+    flex: 1; /* Allow the main content area to take remaining space */
+  }
+  
+  .content-area {
+    padding: 1rem;
+    flex: 1; /* Allow the content area to take remaining space */
+  }

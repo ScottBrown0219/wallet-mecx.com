@@ -1,0 +1,107 @@
+/* SpotTradingFees.css */
+
+.spot-trading-fees-container {
+  background-color: #16171a;
+  color: white;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.spot-trading-fees-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px;
+}
+
+.spot-trading-fees-label {
+  font-size: 1.1rem;
+  margin-right: 0.3rem;
+}
+
+.info-icon {
+  font-size: 0.8rem;
+  margin-right: auto;
+  color: #888;
+}
+
+.details {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.fees-details {
+  display: flex;
+  /* justify-content: space-between; */
+  padding: 8px 24px 24px;
+  display: flex;
+  align-items: center;
+  font-weight: 400;
+}
+
+.maker-fee {
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  color: #888;
+  margin-inline-end: 60px;
+}
+
+.maker-fee-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  -webkit-margin-end: 16px;
+  margin-inline-end: 16px;
+  border-radius: 6px;
+  background-color: rgba(180, 191, 214, 0.12);
+}
+
+.taker-fee {
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+  color: #888;
+  flex-direction: row;
+}
+
+.taker-fee-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  -webkit-margin-end: 16px;
+  margin-inline-end: 16px;
+  border-radius: 6px;
+  background-color: rgba(180, 191, 214, 0.12);
+}
+
+.maker-fee > span:first-child {
+  font-weight: bold;
+  margin-right: 0.2rem;
+  border-right: 1px solid grey;
+  padding-right: 0.4rem;
+}
+
+.taker-fee > span:first-child {
+  font-weight: bold;
+  margin-right: 0.2rem;
+  border-right: 1px solid grey;
+  padding-right: 0.4rem;
+}
+
+.maker-fee > span:nth-child(2),
+.taker-fee > span:nth-child(2) {
+  margin-right: 0.1rem;
+}
+
+.maker-fee > span:last-child,
+.taker-fee > span:last-child {
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+}

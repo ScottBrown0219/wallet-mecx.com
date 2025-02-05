@@ -1,0 +1,29 @@
+.futures {
+  display: flex;
+  background-color: #16171a;
+  padding: 2rem;
+  border-radius: 10px;
+}
+
+.action-button {
+  padding: 70px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 0.8rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+
+}
+
+.futures-header {
+  justify-items: self-start;
+  width: 30%;
+}
+
+.header {
+  display: flex;
+}

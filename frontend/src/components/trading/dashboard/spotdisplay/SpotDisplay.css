@@ -1,0 +1,29 @@
+/* SpotDisplay.css */
+.spot-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.actions-container {
+   background-color: #16171a;
+  border-radius: 8px;
+   display: flex;
+   justify-content: space-around;
+   padding: 1rem;
+}
+
+
+.action-button {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 0.8rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.assets-container {
+  margin-top: 1.5rem;
+}

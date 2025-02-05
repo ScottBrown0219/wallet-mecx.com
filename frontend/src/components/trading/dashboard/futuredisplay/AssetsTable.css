@@ -1,0 +1,167 @@
+/* AssetsTable.css */
+
+.assets-table-container {
+  background-color: #16171a;
+  color: white;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.assets-table-header {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.5rem;
+}
+
+.assets-table-title {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  align-items: center;
+}
+
+.assets-table-title > span {
+  font-size: 1.1rem;
+  margin-right: 0.3rem;
+}
+
+.search-and-filter {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.search-input {
+  background-color: #25282d;
+  border: none;
+  color: white;
+  padding: 0.4rem;
+  border-radius: 4px;
+  outline: none;
+}
+
+.hide-small-balances-label {
+  color: #888;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  cursor: pointer;
+}
+
+.assets-table-headers{
+  /* display: grid; */
+  /* grid-template-columns: 2fr repeat(7, 1fr) 1fr;  */
+  padding-bottom: 0.5rem;
+  /* border-bottom: 1px solid #25282d; */
+  color: #888;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.header-item{
+  text-align: center;
+  cursor: pointer;
+  padding: 0.3rem 0; /* Added padding to align height better */
+}
+
+.header-item > span {
+  margin-left: 0.2rem;
+  font-size: 0.7rem;
+}
+
+.assets-table-content {
+  margin-top: 0.5rem;
+}
+
+.asset-item {
+  display: grid;
+  grid-template-columns: 2fr repeat(7, 1fr) 1fr; /* Consistent column definition */
+  align-items: center;
+  padding: 0.5rem 0;
+  font-size: 0.9rem;
+  border-bottom: 1px solid #25282d;
+}
+
+.asset-name {
+  display: flex;
+  align-items: center;
+  padding: 0 0.5rem; /* added padding to align name */
+}
+
+.asset-icon {
+  font-weight: bold;
+  margin-right: 0.2rem;
+  border-radius: 4px;
+  background: #25282d;
+  padding: 0.2rem 0.3rem;
+}
+
+.asset-values {
+  /* display: grid; */
+  /* grid-template-columns: repeat(7, 1fr) 1fr;  */
+  text-align: center;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.asset-values > span {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+   justify-content: center; /* Added to center content vertically */
+}
+
+.asset-values > span:first-child {
+  color: white;
+}
+
+.action-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #45a1ff;
+}
+
+.transfer,
+.trade {
+  cursor: pointer;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.transfer:hover,
+.trade:hover {
+  background-color: rgba(74,144,226,0.1); /* light blue hover*/
+}
+
+.transfer {
+  margin-right: 0.4rem;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+  align-items: center;
+}
+
+.pagination button {
+  background-color: #25282d;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 0 0.5rem;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.th {
+  width: 50%;
+}

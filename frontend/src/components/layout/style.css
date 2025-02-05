@@ -1,0 +1,22 @@
+@media screen and (min-width: 0px) and (max-width: 800px) {
+  .homePage{
+    position: relative;
+    bottom: 110px;
+    background-color: #000;
+  }
+
+  
+
+  .main {
+    padding: 10px;
+  }
+
+  .title {
+    font-size: 50px;
+    font-weight: 400;
+  }
+
+   }
+   
+
+  

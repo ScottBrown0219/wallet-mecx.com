@@ -1,0 +1,86 @@
+/* src/components/BalanceDisplay.css */
+.balance-display {
+  background-color: #16171a;
+  padding: 2rem;
+  border-radius: 8px;
+  color: white;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.balance-display h1 {
+  margin: 0.5rem 0;
+}
+.balance-display .action-button-container {
+  display: flex;
+  /* gap: 0.5rem; */
+  /* justify-content: flex-end; */
+  box-sizing: border-box;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.balance-display .balance-header {
+  display: bllock;
+  /* justify-self: baseline; */
+  justify-content: space-between;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.balance-display .balance-header button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+}
+
+.balance-display .action-button-container .rightbtn {
+  width: 110px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #f2f4f6;
+}
+
+.balance-display .action-button-container .rightbtn .rightbtn-shape {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid #1c1d21
+}
+
+.balance-display .action-button-container .rightbtn .rightbtn-shape_1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  /* border: 1px solid #1c1d21; */
+  background-color: #1463ff33;
+  border: none;
+}
+
+.balance-display .action-button-container .rightbtn .rightbtn-text {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 400;
+  color: #f2f4f6;
+  word-break: break-word;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

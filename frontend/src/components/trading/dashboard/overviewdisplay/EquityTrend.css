@@ -1,0 +1,32 @@
+/* src/components/OverviewPage/EquityTrend.css */
+
+.equity-trend-container {
+  background-color: #16171a;
+  color: white;
+  border-radius: 8px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-self: space-between;
+}
+
+.equity-trend-container h2 {
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.equity-trend-container .no-data {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.equity-trend-container .no-data img {
+  width: 4rem;
+  height: 4rem;
+  filter: opacity(0.3);
+}

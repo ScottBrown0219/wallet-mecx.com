@@ -1,0 +1,214 @@
+/* AssetsList.css */
+
+.assets-list-container {
+  background-color: #16171a;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  color: #cbd5e0;
+  margin-bottom: 20px; /* Add some space below the AssetsList */
+}
+.assets-list-container:last-child {
+  margin-bottom: 0;
+}
+
+.assets-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.assets-list-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.assets-list-title h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+.search-and-filter {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  justify-content: space-between;
+}
+.right-header-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+.right-header-content > span {
+  font-size: 0.8rem;
+  color: #718096;
+  cursor: pointer;
+}
+.right-header-content > span:hover {
+  color: #a0aec0;
+}
+.search-input {
+  background-color: #2d3748;
+  border: none;
+  color: #cbd5e0;
+  border-radius: 4px;
+  padding: 8px 12px;
+  margin-right: 10px;
+  outline: none;
+  transition: background-color 0.2s ease;
+  flex: 0.7; /* Adjust the flex to make the search input shorter */
+}
+.search-input:focus {
+  background-color: #4a5568;
+}
+.small-balances {
+  font-size: 0.8rem;
+  color: #718096;
+  cursor: pointer;
+}
+.small-balances:hover {
+  color: #a0aec0;
+}
+.small-balances.active {
+  color: #a0aec0;
+}
+
+.assets-list-tabs {
+  display: flex;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.assets-list-tabs button {
+  background-color: transparent;
+  border: none;
+  color: #718096;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.assets-list-tabs button.active {
+  color: #fff;
+  border-color: #4299e1; /* Active tab color */
+  font-weight: 600;
+}
+
+.assets-list-tabs button:hover {
+  color: #a0aec0;
+}
+
+.assets-list-content {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  border-spacing: 0;
+}
+
+thead th {
+  font-weight: 600;
+  text-align: left;
+  padding: 12px 15px;
+  color: #94a3b8;
+  border-bottom: 1px solid #4a5568;
+}
+thead th:first-child {
+  width: 20%;
+}
+thead th:nth-child(2),
+thead th:nth-child(3),
+thead th:nth-child(4) {
+  width: 15%;
+}
+
+thead th:last-child {
+  width: 20%;
+  text-align: right;
+}
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+tbody td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #4a5568;
+  vertical-align: middle;
+}
+tbody td:last-child {
+  text-align: right;
+}
+tbody tr:hover {
+  background-color: #2d3748;
+}
+.asset-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.asset-logo {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.asset-logo.usdt-logo {
+  background-image: url("https://s2.coinmarketcap.com/static/img/coins/64x64/825.png");
+}
+.asset-logo.btc-logo {
+  background-image: url("https://s2.coinmarketcap.com/static/img/coins/64x64/1.png");
+}
+.asset-logo.eth-logo {
+  background-image: url("https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png");
+}
+.asset-logo.sol-logo {
+  background-image: url("https://s2.coinmarketcap.com/static/img/coins/64x64/5426.png");
+}
+.asset-logo.mx-logo {
+  background-image: url("https://s2.coinmarketcap.com/static/img/coins/64x64/4658.png");
+}
+.asset-name-full {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+.asset-name-full > span:first-child {
+  font-weight: 600;
+}
+.action-link {
+  color: #4299e1;
+  cursor: pointer;
+  margin-left: 10px;
+  text-decoration: none;
+}
+.action-link:hover {
+  text-decoration: underline;
+}
+.convert-small-balances {
+  color: #4299e1;
+}
+
+@media (max-width: 768px) {
+  .assets-list-title {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .search-and-filter {
+    margin-top: 10px;
+  }
+}

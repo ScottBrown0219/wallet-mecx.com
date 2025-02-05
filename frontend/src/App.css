@@ -1,0 +1,35 @@
+.App {
+  text-align: center;
+}
+
+.app-container {
+  padding: 0 30px;
+}
+
+
+
+
+@media screen and (min-width: 0px) and (max-width: 800px) {
+  .mobile {
+   display: block;
+  }
+ 
+  .comp {
+   display: none;
+  }
+
+  .container {
+    background-color: black;
+  }
+
+ 
+
+ }
+ 
+ 
+ @media screen and (min-width: 801px) and (max-width: 3000px) {
+   .mobile {
+    display: none;
+   }
+ 
+  }

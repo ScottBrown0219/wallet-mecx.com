@@ -1,0 +1,39 @@
+/* src/components/OverviewPage/RecentTransactions.css */
+.recent-transactions-container {
+  /* opacity: 0.9; */
+  background-color: #16171a;
+  color: white;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+
+.recent-transactions-container .header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.recent-transactions-container .transaction-content button {
+    color: #3b82f6;
+    background-color: transparent;
+    border: none;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    font-size: 0.8rem
+}
+
+.recent-transactions-container .transaction-content .no-data {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 0;
+    opacity: 0.7;
+}
+
+.recent-transactions-container .transaction-content .no-data img {
+    width: 4rem;
+    height: 4rem;
+    filter: opacity(0.3);
+}
