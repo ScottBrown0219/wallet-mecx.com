@@ -67,40 +67,43 @@ const Verify = () => {
   };
 
 
-  
+
 
 
   return (
     <div className="register-container">
-      <h1 className="login-header">Verify E-mail</h1>
-      <form onSubmit={handleSubmit} className="login-form">
-        <div className="form-group">
-          <label htmlFor="username">Code:</label>
-          <input
-            type="text"
-            id="code"
-            placeholder="Six digit code"
-            value={formData.code}
-            onChange={handleChange}
-            maxLength="6"
-            required
-            className="form-input"
-          />
-        </div>
+      <div className="register-container-verify">
+        <h1 className="login-header">Verify E-mail</h1>
+        <form onSubmit={handleSubmit} className="login-form">
+          <div className="form-group">
+            <label htmlFor="username">Code:</label>
+            <input
+              type="text"
+              id="code"
+              placeholder="Six digit code"
+              value={formData.code}
+              onChange={handleChange}
+              maxLength="6"
+              required
+              className="form-input"
+            />
+          </div>
 
-        <button type="submit" className="register-button" disabled={isLoading}>
-          {isLoading ? "Confirming..." : "Confirm"}
-        </button>
-      </form>
+          <button type="submit" className="register-button" disabled={isLoading}>
+            {isLoading ? "Confirming..." : "Confirm"}
+          </button>
+        </form>
 
-      <p className="login-form-p">
-        Already have an account?
-        <span onClick={() => navigate("/login")} className="register-link">
-          Login here
-        </span>
-      </p>
+        <p className="login-form-p">
+          Already have an account?
+          <span onClick={() => navigate("/login")} className="register-link">
+            Login here
+          </span>
+        </p>
 
-      {error && <p className="error-message">{error}</p>}
+        {error && <p className="error-message">{error}</p>}
+      </div>
+
     </div>
   );
 };

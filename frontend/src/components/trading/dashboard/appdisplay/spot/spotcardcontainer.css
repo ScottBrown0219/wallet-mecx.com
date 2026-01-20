@@ -1,0 +1,134 @@
+.SpotCardcontainer {
+    position: sticky;
+    top: -11rem;
+    background-color: black;
+    z-index: 1000;
+    /* display: flex; */
+    flex-wrap: wrap;
+    /* justify-content: space-between; */
+    align-items: stretch;
+    gap: 2rem;
+    margin-top: 5%;
+    /* background-color: black; */
+    /* background: rgba(34, 32, 32, 0.815); */
+}
+.spotblance-card {
+    /* background: #2b2d31ad; */
+    padding: 16px;
+    border-radius: 10px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.spotcontent {
+    /* margin-left: 1rem; */
+    justify-items: start;
+    display: block;
+}
+
+.spotcontent h4 {
+    margin-left: 1rem;
+}
+
+.spotcontent h6 {
+    color: #5d5e66;
+    margin: 1rem;
+}
+
+.spotcardcontent {
+    display: flex;
+    justify-self: stretch;
+    place-content: space-between;
+    align-items: center;
+}
+
+.spotcontent p .analysis {
+    color: #f0e9e9;
+    display: flex;
+    justify-self: stretch;
+    /* place-content: space-between; */
+    align-items: center;
+    margin-left: 1rem;
+}
+
+/* .coin {
+    background-color: #2a2d34;
+    color: #d1d5db;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 16px;
+    border: none;
+    cursor: pointer;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    transition: background 0.3s ease;
+} */
+
+/* .coin:hover {
+    background-color: #5d5e66;
+} */
+
+.s {
+    margin-right: 1rem;
+}
+
+.ss{
+    margin-right: 5px;
+    color: white;
+}
+.sss {
+    
+    margin-right: 2px;
+}
+
+
+.spotcontent a.small {
+    color: #5d5e66;
+    font-size: 18px;
+}
+.spotcontent p .m{
+    color: #5d5e66;
+    margin-left: 1rem;
+}
+.spotcontent p {
+    margin-left: 1rem;
+}
+
+.spotactions {
+    width: 100%;
+    display: block;
+    justify-self: anchor-center;
+    /* margin: 5%; */
+    justify-self: center;
+}
+
+
+.up button {
+    border-radius: 1rem;
+    justify-content: space-evenly;
+    justify-self: anchor-center;
+    margin: 2%;
+    /* width: 100%; */
+    justify-self: center;
+    color: #f0e9e9;
+    border-color: #5d5e66;
+}
+
+.down button {
+    width: 100%;
+    margin-top: 3%;
+    /* justify-self: anchor-center; */
+    border-radius: 1rem;
+    justify-content: space-between;
+    color: #f0e9e9;
+    border-color: #5d5e66;
+    
+}
+.down {
+    padding-left: 3rem;
+    padding-right: 3rem;
+}
+
+

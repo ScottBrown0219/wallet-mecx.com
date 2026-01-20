@@ -3,6 +3,7 @@ import { useAuth } from "../../contexts/AuthContext";
 import "./styles.css";
 import Register from "../auth/Register";
 import BalanceDashboard from "../trading/dashboard/sidebar/Sidebar";
+import UserPannel from "../UserPannel/UserPannel";
 
 const Wallet = () => {
   const { isAuthenticated } = useAuth();
@@ -10,7 +11,8 @@ const Wallet = () => {
   return (
     <div>
         {isAuthenticated ? (
-            <BalanceDashboard />
+            // <BalanceDashboard />
+            <UserPannel />
         ): (
             <Register />
         )}

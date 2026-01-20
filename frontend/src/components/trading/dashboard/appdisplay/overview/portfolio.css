@@ -1,0 +1,26 @@
+.portfolio {
+    margin-top: 3rem;
+}
+
+.portfolio h5 {
+    margin-bottom: 1.5rem;
+    text-align-last: justify;
+    margin: 1rem;
+}  
+
+
+.portfolio-sort {
+    display: flex;
+    justify-content: space-between;
+    margin: 1rem;
+}
+
+.portfolio-future {
+    display: flex;
+    margin: 1rem;
+    justify-content: space-between;
+}
+
+.total {
+    color: rgba(127, 132, 143, 0.479);
+}

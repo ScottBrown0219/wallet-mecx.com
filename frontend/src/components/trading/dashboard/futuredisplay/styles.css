@@ -1,0 +1,43 @@
+/* styles.css */
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  position: relative;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed; /* Key change: Fixed table layout */
+}
+
+.data-table th,
+.data-table td {
+  padding: 8px;
+  border: 1px solid #ddd;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.actions-cell {
+  position: sticky;
+  top: 0;
+  right: 0;
+  background-color: white;
+  z-index: 1;
+  /* width: 100px;  Width is now set in the component */
+  padding: 8px;
+}
+
+.actions-bar {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+}
+
+/* Optional: Add hover effect to rows */
+.data-table tbody tr:hover {
+  background-color: #f0f0f0;
+}

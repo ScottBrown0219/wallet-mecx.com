@@ -3,15 +3,16 @@ import React from "react";
 import EstimatedBalance from "./EstimatedBalance";
 import SpotTradingFees from "./SpotTradingFees";
 import "./SpotDisplay.css";
-import AssetsList from "./AssetsList";
+import "../overviewdisplay/overview.css";
+import SpotAssetsList from "./SpotAssetsList";
 
 const SpotDisplay = () => {
   return (
-    <div className="spot-container">
+    <div className="overview-page">
       <EstimatedBalance />
       <SpotTradingFees />
       <div className="assets-container">
-        <AssetsList />
+        <SpotAssetsList />
       </div>
     </div>
   );

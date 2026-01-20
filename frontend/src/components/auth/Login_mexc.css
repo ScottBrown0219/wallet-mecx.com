@@ -1,0 +1,96 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-around;
+    max-width: 800px;
+  /* height: 100vh; */
+  /* width: 600px; */
+  /* background-color: #0d0f1a; */
+}
+
+.login-box {
+  padding: 2rem;
+  /* background: #1a1d2e; */
+  border-radius: 10px;
+  /* width: 100%; */
+  /* width: 50px; */
+  /* max-width: 400px; */
+  text-align: center;
+}
+
+.login-header {
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.input-group {
+  margin-bottom: 1rem;
+}
+
+.stay-logged-text {
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+.error-text {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.captcha-box {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.login-button {
+  margin-top: 1rem;
+  background: #0066ff;
+  width: 100%;
+}
+
+.forgot-password {
+  color: #0066ff;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+.divider {
+  margin: 1.5rem 0;
+  color: #666;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+  margin-top: 1rem;
+}
+
+.register-text {
+  margin-top: 1rem;
+  color: #fff;
+}
+
+.register-link {
+  color: #0066ff;
+  cursor: pointer;
+}
+
+.SignBanner_banner___1vlP
+{
+  display: block;
+  width: 340px;
+  height: 570px;
+  border-radius: 16px;
+}
+
+@media screen and (max-width:800px) {
+
+  .login-container {
+    display: block;
+  }
+  
+}

@@ -5,6 +5,7 @@
   min-height: 100vh;
   background-color: #191a1b;
   color: white;
+  /* position: absolute; */
 }
 .trading-panel {
   margin-top: 72px;

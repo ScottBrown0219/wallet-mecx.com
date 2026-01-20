@@ -1,0 +1,114 @@
+.FuturesCardcontainer {
+    /* display: flex; */
+    position: sticky;
+    top: -20rem;
+    background-color: black;
+    z-index: 1000;
+    flex-wrap: wrap;
+    /* justify-content: space-between; */
+    align-items: stretch;
+    gap: 2rem;
+    margin-top: 5%;
+    /* background-color: black; */
+    /* background: rgba(34, 32, 32, 0.815); */
+}
+.blance-card {
+    /* background: #2b2d31ad; */
+    padding: 16px;
+    border-radius: 10px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.content {
+    margin-left: 1rem;
+    justify-items: start;
+    display: block;
+}
+.content h6 {
+    color: #5d5e66;
+}
+
+.cardcontent {
+    display: flex;
+    justify-self: normal;
+    place-content: space-between;
+    align-items: center;
+}
+
+.futuresicon {
+    /* background-color: #2a2d34; */
+    color: #d1d5db;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 16px;
+    border: none;
+    cursor: pointer;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    transition: background 0.3s ease;
+}
+
+.futuresicon:hover {
+    background-color: #5d5e66;
+}
+
+.content a.small {
+    color: #5d5e66;
+    font-size: 18px;
+}
+.content p {
+    color: #5d5e66;
+}
+
+.futuresactions {
+    width: 100%;
+    justify-content: space-evenly;
+    display: block;
+    justify-self: anchor-center;
+    margin: 5%;
+    /* justify-self: center; */
+}
+
+.futuresactions button {
+    margin-right: 0%;
+    border-radius: 1rem;
+
+}
+
+.futures-icon {
+    font-size: 20px;
+    color: #ebeef3;
+    margin-right: 2rem;
+}
+.analysis {
+    font-size: 18px;
+    color: #ebeef3;
+}
+
+.up {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.futures-value {
+    width: 100%;
+    margin-top: 2rem;
+}
+.valueup {
+    display: flex;
+    justify-content: flex-start;
+}
+.valueup2 {
+    margin-left: 20%;
+    justify-items: flex-start;
+}
+.valuedown {
+    margin-top: 1rem;
+    justify-items: start;
+}
+.valueup1 {
+    justify-items: flex-start;
+}

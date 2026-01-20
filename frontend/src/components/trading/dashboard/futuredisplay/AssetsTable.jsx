@@ -84,7 +84,7 @@ const AssetsTable = () => {
     <div className="assets-table-container">
       <table>
         <thead>
-          <tr>
+          {/* <tr> */}
             <div className="assets-table-header">
               <div className="assets-table-title">
                 Assets List
@@ -106,7 +106,7 @@ const AssetsTable = () => {
                   </label>
                 </div>
               </div>
-
+              <tr>
               <div className="assets-table-headers">
                 {headers.map((header) => (
                   <th>
@@ -122,8 +122,9 @@ const AssetsTable = () => {
                   </th>
                 ))}
               </div>
+              </tr>
             </div>
-          </tr>
+          {/* </tr> */}
         </thead>
         <tbody>
           <div className="assets-table-content">

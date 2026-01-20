@@ -1,0 +1,19 @@
+.register-r {
+    align-content: center;
+    place-items: anchor-center;
+}
+.register-l {
+    display: block;
+}
+
+
+@media screen and (max-width: 800px) {
+    .register-l {
+        padding: 2rem;
+        display: block;
+    }
+    .register-r {
+        align-content: center;
+        place-items: anchor-center;
+    }
+}

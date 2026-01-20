@@ -38,18 +38,23 @@
 
 .login-container,
 .register-container {
+  justify-content: space-around;
+  display: flex;
   width: 100%;
   height: auto;
-  max-width: 400px;
+  max-width: 50rem;
   margin: 100px auto;
   padding: 2rem;
   background-color: #1a1a2e;
-  border-radius: 8px;
+  border-radius: 2rem;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   color: #fff;
 }
 
 .login-header {
+  justify-content: center;
+  display: flex;
+  justify-content: space-between;
   text-align: center;
   margin-bottom: 1.5rem;
   color: #fff;
@@ -148,11 +153,17 @@
   margin-top: 0.25rem;
   text-align: center;
 }
+.register-l {
+  display: block;
+}
+.register-container-verify {
+  display: block;
+}
 
-
-@media screen and (min-width: 339px) and (max-width: 600px) {
+@media screen and (min-width: 339px) and (max-width: 800px) {
   .login-container,
   .register-container {
+    display: block;
     margin: 50px auto;
     padding: 1.5rem;
     background-color: #000;

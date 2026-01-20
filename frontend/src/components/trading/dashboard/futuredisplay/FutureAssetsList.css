@@ -1,0 +1,88 @@
+/* Make table header sticky */
+.table-fixed thead th {
+  background-color: #1c1d21;
+  font-size: 12px;
+  font-weight: 400;
+  border: none;
+  padding: 10px 8px;
+  text-align: center;
+  width: 9%;
+}
+
+
+.crypto {
+  text-align: left !important;
+}
+
+/* Fix action column width and make it sticky on the right */
+.action-col {
+  width: 150px; /* Adjust as needed */
+  position: sticky;
+  right: 0;
+  z-index: 2; /* Higher z-index than header */
+}
+
+/* Ensure table cells align with sticky columns */
+.table-fixed tbody td {
+  padding: 0.75rem; /* Adjust as needed */
+  text-align: right;
+  color: #ccc;
+}
+
+/* Optional: Add some spacing between table and pagination */
+.mt-3 {
+  margin-top: 1rem;
+}
+
+/* Optional: Adjust table header padding */
+.table-responsive thead th {
+  padding: 0.75rem;
+}
+
+/* Optional: Style the pagination */
+.pagination {
+  justify-content: center; /* Center the pagination */
+}
+
+.d-flex {
+  display: flex;
+  justify-content: space-between;
+}
+
+.asset-header {
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.asset-header-1 {
+  display: flex;
+  justify-content: space-between;
+  margin-right: 10px;
+}
+
+.asset-header-2 {
+  display: flex;
+  align-items: center;
+  text-align: end;
+}
+
+.pagination {
+  justify-content: center;
+}
+
+.pagination .page-item.active .page-link {
+  background-color: #007bff;
+  border-color: #007bff;
+  color: white;
+}
+
+.pagination .page-link {
+  color: #000;
+}
+
+.pagination .page-item.disabled .page-link {
+  color: #ccc;
+}
+

@@ -1,0 +1,112 @@
+/* Main container */
+.assets-container {
+    background-color: black;
+    color: white;
+    width: 100%;
+    /* padding: 20px; */
+    border-radius: 10px;
+    /* max-width: 400px; */
+}
+
+/* Title */
+.title {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Search Bar */
+.search-bar {
+    position: sticky;
+    top: 7.2rem;
+    background-color: black;
+    z-index: 30;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    /* background-color: #222; */
+    color: white;
+    /* background: #bbb; */
+    transition: all 0.3s ease;
+    padding: 8px 12px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+
+/* }
+.search-bar.hidden {
+    position: fixed;
+    top: -20px; /* Adjust based on your navbar height */
+    left: 0;
+    width: 100%;
+    transition: top 0.3s ease;
+}
+ */
+
+
+.search-icon {
+    color: white;
+    margin-right: 8px;
+}
+
+.search-input {
+    transition: all 0.3s ease;
+    color: white;
+    flex: 1;
+}
+
+/* Filters */
+.filters {
+    position: sticky;
+    top: 11rem;
+    z-index: 60;
+    background-color: black;
+    display: flex;
+    /* justify-content: space-between; */
+    margin-bottom: 15px;
+}
+
+.filter-label {
+    color: white;
+    font-size: 14px;
+}
+
+/* Asset List */
+.asset-item {
+    display: flex;
+    align-items: center;
+    /* padding: 10px 0; */
+    padding-bottom: 50px;
+}
+/* .futures-scroll {
+    padding-bottom: 50px;
+} */
+
+.asset-icon {
+    width: 30px;
+    height: 30px;
+}
+
+.asset-name {
+    font-weight: bold;
+    color: white;
+}
+
+.asset-fullname {
+    font-size: 12px;
+    color: #bbb;
+}
+
+.asset-info {
+    text-align: right;
+    margin-left: auto;
+    display: block;
+}
+
+.asset-amount {
+    font-weight: bold;
+    color: white;
+}
+
+.asset-usd {
+    font-size: 12px;
+    color: #bbb;
+}

@@ -59,7 +59,7 @@ const SuccessRegister = () => {
 
 
   return (
-    <div className="register-container">
+    <div className="register-container-verify">
       <h1 className="login-header">Account Successfully Verified</h1>
 
       <p className="login-form-p">

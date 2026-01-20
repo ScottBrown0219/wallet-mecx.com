@@ -85,6 +85,16 @@
   text-overflow: ellipsis;
 }
 
+.balance-estimated {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 400;
+  color: #87909f;
+  display: flex;
+  align-items: center;
+}
+
+
 @media screen and (max-width: 800px) {
   .balance-display {
     display: block;

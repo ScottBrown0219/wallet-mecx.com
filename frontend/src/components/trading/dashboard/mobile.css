@@ -1,0 +1,75 @@
+/* styles.css */
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0%;
+    padding: 0;
+  }
+  
+  .mobileApp {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+  
+  .container {
+    width: 100%;
+    margin: 100%;
+    max-width: 600px;
+  }
+  
+  /* Header */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px;
+    border-bottom: 1px solid gray;
+  }
+  
+  .header nav {
+    display: flex;
+    gap: 16px;
+  }
+  
+  /* Alert Box */
+  .alert-box {
+    background: #ff9800;
+    color: black;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 100% ;
+  }
+  
+  /* Balance Card */
+  .balance-card {
+    background: #1a1a1a !important;
+    padding: 16px;
+    border-radius: 10px;
+    margin: 20px 0;
+    text-align: center;
+  }
+  
+  .actions {
+    margin-top: 16px;
+    display: flex;
+    justify-content: space-around;
+  }
+  
+  /* Portfolio */
+  .portfolio {
+    margin-top: 20px;
+  }
+  
+  .portfolio-item {
+    background: #222 !important;
+    margin-bottom: 10px;
+    border-radius: 10px;
+  }
+  
+  .portfolio-content {
+    display: flex;
+    justify-content: space-between;
+  }
+  

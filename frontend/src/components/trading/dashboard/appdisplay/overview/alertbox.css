@@ -1,0 +1,11 @@
+.alert-box {
+    background: rgba(70, 39, 19, 0.473);
+    width: 100%;
+    color: #a04b09ee;
+    font-weight: bold;
+    /* margin: 3%; */
+}
+.transbox {
+    width: 100%;
+
+}

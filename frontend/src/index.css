@@ -149,3 +149,7 @@ html, body {
 .w-50 {
   width: 50%;
 }
+
+#root{
+  position:absolute
+}

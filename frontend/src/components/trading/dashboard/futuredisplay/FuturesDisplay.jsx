@@ -1,17 +1,18 @@
 import React from "react";
-import FuturesFees from "./FuturesFees";
+import FuturesTradingFees from "./FuturesTradingFees.jsx";
 import FuturesBalance from "./FuturesBalance.jsx";
-import "./futures.css";
+import "../overviewdisplay/overview.css";
 import AssetsList from "./AssetsTable.jsx";
+import FutureAssetsList from "./FutureAssetsList.jsx";
 
 function FuturesDisplay() {
   return (
-    <div className="futures-page">
+    <div className="overview-page">
       <FuturesBalance />
-      <div className="main-futures"></div>
-      <FuturesFees />
-      <div className="main-futures"></div>
-      <AssetsList />
+      <FuturesTradingFees />
+      <div className="assets-container">
+        <FutureAssetsList  />
+      </div>
     </div>
   );
 }

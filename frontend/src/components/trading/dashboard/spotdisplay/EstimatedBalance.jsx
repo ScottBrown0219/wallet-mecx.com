@@ -8,8 +8,30 @@ const EstimatedBalance = () => {
     <div className="balance-display">
       <div className="balance-header">
         <div className="estimated-balance-header">
-          <span className="estimated-balance-label">Estimated Balance</span>
-          <span className="info-icon">ⓘ</span>
+          <div className="balance-estimated">
+            <span>Estimated Balance</span>
+            <svg
+              class="sc-eqUAAy cMqsAc eye mx-icon"
+              focusable="false"
+              width="1em"
+              height="1em"
+              fill="currentColor"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              data-icon="EyeOutlined"
+            >
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M15.7334 12.0001C15.7334 14.0619 14.0619 15.7334 12.0001 15.7334C9.93819 15.7334 8.26672 14.0619 8.26672 12.0001C8.26672 9.93819 9.93819 8.26672 12.0001 8.26672C14.0619 8.26672 15.7334 9.93819 15.7334 12.0001ZM14.2657 12.0001C14.2657 13.2513 13.2513 14.2657 12.0001 14.2657C10.7488 14.2657 9.73442 13.2513 9.73442 12.0001C9.73442 10.7488 10.7488 9.73442 12.0001 9.73442C13.2513 9.73442 14.2657 10.7488 14.2657 12.0001Z"
+              ></path>
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M12 4.80005C16.602 4.80005 20.4968 7.82788 21.8009 12.0001C20.4968 16.1722 16.602 19.2 12.0001 19.2C7.3981 19.2 3.50334 16.1722 2.19922 12C3.50334 7.82786 7.3981 4.80005 12 4.80005ZM12.0001 17.7334C8.22035 17.7334 4.99392 15.3495 3.7487 12C4.99392 8.65061 8.22036 6.26672 12 6.26672C15.7797 6.26672 19.0062 8.65062 20.2514 12.0001C19.0062 15.3495 15.7797 17.7334 12.0001 17.7334Z"
+              ></path>
+            </svg>
+          </div>
         </div>
         <div className="balance-amount">
           <span className="amount">0</span>

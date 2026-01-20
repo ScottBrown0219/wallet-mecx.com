@@ -1,0 +1,19 @@
+.nav-header {
+    display: flex;
+}
+
+.header {
+    justify-content: flex-start;
+    margin-left: 1rem;
+}
+.header h6 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    /* color: #fff; */
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
+}
+.header .button h6 {
+    margin-right: 0.5rem;
+    margin-left: 0.5rem;
+}

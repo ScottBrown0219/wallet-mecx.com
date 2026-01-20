@@ -1,0 +1,78 @@
+.Cardcontainer {
+    /* display: flex; */
+    flex-wrap: wrap;
+    /* justify-content: space-between; */
+    align-items: stretch;
+    gap: 2rem;
+    margin-top: 5%;
+    /* background-color: black; */
+    /* background: rgba(34, 32, 32, 0.815); */
+}
+.blance-card {
+    /* background: #2b2d31ad; */
+    padding: 16px;
+    border-radius: 10px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.content {
+    margin-left: 1rem;
+    justify-items: start;
+    display: block;
+}
+.content h6 {
+    color: #5d5e66;
+}
+
+.cardcontent {
+    display: flex;
+    justify-self: normal;
+    place-content: space-between;
+    align-items: center;
+}
+
+.coin {
+    background-color: #2a2d34;
+    color: #d1d5db;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 16px;
+    border: none;
+    cursor: pointer;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    transition: background 0.3s ease;
+}
+
+.coin:hover {
+    background-color: #5d5e66;
+}
+
+.content a.small {
+    color: #5d5e66;
+    font-size: 18px;
+}
+.content p {
+    color: #5d5e66;
+}
+
+.actions {
+    width: 100%;
+    justify-content: space-evenly;
+    display: flex;
+    justify-self: anchor-center;
+    margin: 5%;
+    /* justify-self: center; */
+}
+
+.actions button {
+    margin-right: 0%;
+    border-radius: 1rem;
+    color: #d1d5db;
+    border-color: #2a2d34;
+
+}
+

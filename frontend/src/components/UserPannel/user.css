@@ -9,38 +9,70 @@
   .user-pannel {
     background-color: transparent;
   }
-  
-  
-  }
 
-  /* .app-container {
+
+}
+
+/* .app-container {
     display: flex;
     flex-direction: column;
     height: 100vh; /* Use full viewport height */
-    /* background-color: #111827; */
-    /* } */ /**/
-  
+/* background-color: #111827; */
+/* } */
+/**/
+
+.main-content {
+  display: flex;
+  flex: 1;
+  /* Allow the main content area to take remaining space */
+}
+
+.content-area {
+  padding: 1rem;
+  flex: 1;
+  /* Allow the content area to take remaining space */
+}
+
+.user-pannel-browser {
+  /* display: flex; */
+  justify-content: center;
+  align-items: center;
+  /* flex-direction: column; */
+}
+
+.user-pannel-mobile {
+  display: none;
+}
+
+@media screen and (max-width:800px) {
   .main-content {
+    display: block;
+    justify-items: center;
+
+  }
+
+  .main-area {
     display: flex;
-    flex: 1; /* Allow the main content area to take remaining space */
+
   }
-  
+
   .content-area {
-    padding: 1rem;
-    flex: 1; /* Allow the content area to take remaining space */
+    width: 100%;
   }
 
-  @media screen and (max-width:800px) {
-    .main-content {
-      display: block;
-      justify-items: center;
-
-    }
-    .main-area {
-      display: flex;
-
-    }
-    .content-area {
-      width: 100%;
-    }
+  .user-pannel-browser {
+    display: none;
   }
+
+  .user-pannel-mobile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+}
+
+/* .main-header {
+    d
+    isplay: none;
+  } */
